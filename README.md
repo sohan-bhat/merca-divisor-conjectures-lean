@@ -13,7 +13,7 @@ Lean 4 proofs that settle Conjectures 2, 3, 4 and 5 of Merca's 2022 paper on the
 
 The conjectures come from M. Merca, [Axioms 11 (2022), no. 7, 342](https://doi.org/10.3390/axioms11070342). The paper with the proof in ordinary writing is at https://doi.org/10.5281/zenodo.25513189
 
-The proofs were found and written with the assistance of an AI system, Claude. No mathematician has reviewed the proofs.
+No mathematician has reviewed the proofs.
 
 ## Install
 
