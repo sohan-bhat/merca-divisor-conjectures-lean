@@ -1,5 +1,7 @@
 # merca-divisor-conjectures-lean
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-23-000021.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000021) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25513189.svg)](https://doi.org/10.5281/zenodo.25513189)
+
 Lean 4 proofs that settle Conjectures 2, 3, 4 and 5 of Merca's 2022 paper on the number of divisors modulo 4
 
 | Conjecture | Result | Theorem in `Solution.lean` |
